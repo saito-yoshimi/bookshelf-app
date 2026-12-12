@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /var/www/html/app/Http</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../_css/bootstrap.min.css?v=10.1.16" rel="stylesheet" type="text/css">
+  <link href="../_css/nv.d3.min.css?v=10.1.16" rel="stylesheet" type="text/css">
+  <link href="../_css/style.css?v=10.1.16" rel="stylesheet" type="text/css">
+  <link href="../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../index.html">/var/www/html/app</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Http</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Controllers/Api/V1/AuthController.php.html#9">App\Http\Controllers\Api\V1\AuthController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#17">App\Http\Controllers\Api\V1\BookController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/FavoriteController.php.html#10">App\Http\Controllers\FavoriteController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#12">App\Http\Controllers\GenreController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#13">App\Http\Controllers\LoginController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/NotificationController.php.html#8">App\Http\Controllers\NotificationController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#15">App\Http\Controllers\ReadingPlanController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReportController.php.html#9">App\Http\Controllers\ReportController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#14">App\Http\Controllers\ReviewController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Middleware/RedirectIfAuthenticated.php.html#11">App\Http\Middleware\RedirectIfAuthenticated</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Middleware/TrustHosts.php.html#7">App\Http\Middleware\TrustHosts</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/LoginRequest.php.html#7">App\Http\Requests\LoginRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/RegisterRequest.php.html#8">App\Http\Requests\RegisterRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreBookRequest.php.html#7">App\Http\Requests\StoreBookRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreGenreRequest.php.html#7">App\Http\Requests\StoreGenreRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReadingPlanRequest.php.html#7">App\Http\Requests\StoreReadingPlanRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReviewRequest.php.html#7">App\Http\Requests\StoreReviewRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateBookRequest.php.html#8">App\Http\Requests\UpdateBookRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateGenreRequest.php.html#8">App\Http\Requests\UpdateGenreRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReadingPlanRequest.php.html#9">App\Http\Requests\UpdateReadingPlanRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReviewRequest.php.html#7">App\Http\Requests\UpdateReviewRequest</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/BookDetailResource.php.html#8">App\Http\Resources\BookDetailResource</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/BookResource.php.html#8">App\Http\Resources\BookResource</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/ReviewResource.php.html#8">App\Http\Resources\ReviewResource</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#17">App\Http\Controllers\BookController</a></td><td class="text-right">1%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Controllers/BookController.php.html#17">App\Http\Controllers\BookController</a></td><td class="text-right">362</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#17">App\Http\Controllers\Api\V1\BookController</a></td><td class="text-right">90</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#14">App\Http\Controllers\ReviewController</a></td><td class="text-right">90</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#12">App\Http\Controllers\GenreController</a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="Controllers/ReportController.php.html#9">App\Http\Controllers\ReportController</a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#13">App\Http\Controllers\LoginController</a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Middleware/RedirectIfAuthenticated.php.html#11">App\Http\Middleware\RedirectIfAuthenticated</a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Controllers/FavoriteController.php.html#10">App\Http\Controllers\FavoriteController</a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Controllers/Api/V1/AuthController.php.html#9">App\Http\Controllers\Api\V1\AuthController</a></td><td class="text-right">6</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Controllers/Api/V1/AuthController.php.html#11"><abbr title="App\Http\Controllers\Api\V1\AuthController::token">token</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#23"><abbr title="App\Http\Controllers\Api\V1\BookController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#59"><abbr title="App\Http\Controllers\Api\V1\BookController::show">show</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#81"><abbr title="App\Http\Controllers\Api\V1\BookController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#98"><abbr title="App\Http\Controllers\Api\V1\BookController::update">update</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#123"><abbr title="App\Http\Controllers\Api\V1\BookController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#22"><abbr title="App\Http\Controllers\BookController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#81"><abbr title="App\Http\Controllers\BookController::show">show</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#107"><abbr title="App\Http\Controllers\BookController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#135"><abbr title="App\Http\Controllers\BookController::edit">edit</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#146"><abbr title="App\Http\Controllers\BookController::update">update</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#179"><abbr title="App\Http\Controllers\BookController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#194"><abbr title="App\Http\Controllers\BookController::searchByIsbn">searchByIsbn</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/FavoriteController.php.html#15"><abbr title="App\Http\Controllers\FavoriteController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/FavoriteController.php.html#29"><abbr title="App\Http\Controllers\FavoriteController::toggle">toggle</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#17"><abbr title="App\Http\Controllers\GenreController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#29"><abbr title="App\Http\Controllers\GenreController::show">show</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#47"><abbr title="App\Http\Controllers\GenreController::create">create</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#55"><abbr title="App\Http\Controllers\GenreController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#68"><abbr title="App\Http\Controllers\GenreController::edit">edit</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#76"><abbr title="App\Http\Controllers\GenreController::update">update</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#89"><abbr title="App\Http\Controllers\GenreController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#15"><abbr title="App\Http\Controllers\LoginController::login">login</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#39"><abbr title="App\Http\Controllers\LoginController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#55"><abbr title="App\Http\Controllers\LoginController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/NotificationController.php.html#13"><abbr title="App\Http\Controllers\NotificationController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/NotificationController.php.html#29"><abbr title="App\Http\Controllers\NotificationController::markAsRead">markAsRead</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/NotificationController.php.html#52"><abbr title="App\Http\Controllers\NotificationController::markAllAsRead">markAllAsRead</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#20"><abbr title="App\Http\Controllers\ReadingPlanController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#40"><abbr title="App\Http\Controllers\ReadingPlanController::create">create</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#53"><abbr title="App\Http\Controllers\ReadingPlanController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#79"><abbr title="App\Http\Controllers\ReadingPlanController::edit">edit</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#94"><abbr title="App\Http\Controllers\ReadingPlanController::update">update</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#114"><abbr title="App\Http\Controllers\ReadingPlanController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#128"><abbr title="App\Http\Controllers\ReadingPlanController::complete">complete</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReadingPlanController.php.html#145"><abbr title="App\Http\Controllers\ReadingPlanController::authorizePlan">authorizePlan</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReportController.php.html#11"><abbr title="App\Http\Controllers\ReportController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#16"><abbr title="App\Http\Controllers\ReviewController::index">index</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#33"><abbr title="App\Http\Controllers\ReviewController::like">like</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#42"><abbr title="App\Http\Controllers\ReviewController::store">store</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#62"><abbr title="App\Http\Controllers\ReviewController::edit">edit</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#74"><abbr title="App\Http\Controllers\ReviewController::update">update</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#97"><abbr title="App\Http\Controllers\ReviewController::destroy">destroy</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Middleware/RedirectIfAuthenticated.php.html#18"><abbr title="App\Http\Middleware\RedirectIfAuthenticated::handle">handle</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Middleware/TrustHosts.php.html#14"><abbr title="App\Http\Middleware\TrustHosts::hosts">hosts</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/LoginRequest.php.html#9"><abbr title="App\Http\Requests\LoginRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/LoginRequest.php.html#14"><abbr title="App\Http\Requests\LoginRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/LoginRequest.php.html#22"><abbr title="App\Http\Requests\LoginRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/RegisterRequest.php.html#10"><abbr title="App\Http\Requests\RegisterRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/RegisterRequest.php.html#15"><abbr title="App\Http\Requests\RegisterRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/RegisterRequest.php.html#34"><abbr title="App\Http\Requests\RegisterRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreBookRequest.php.html#12"><abbr title="App\Http\Requests\StoreBookRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreBookRequest.php.html#22"><abbr title="App\Http\Requests\StoreBookRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreBookRequest.php.html#39"><abbr title="App\Http\Requests\StoreBookRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreGenreRequest.php.html#12"><abbr title="App\Http\Requests\StoreGenreRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreGenreRequest.php.html#20"><abbr title="App\Http\Requests\StoreGenreRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreGenreRequest.php.html#35"><abbr title="App\Http\Requests\StoreGenreRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReadingPlanRequest.php.html#12"><abbr title="App\Http\Requests\StoreReadingPlanRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReadingPlanRequest.php.html#20"><abbr title="App\Http\Requests\StoreReadingPlanRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReadingPlanRequest.php.html#38"><abbr title="App\Http\Requests\StoreReadingPlanRequest::attributes">attributes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReadingPlanRequest.php.html#49"><abbr title="App\Http\Requests\StoreReadingPlanRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReviewRequest.php.html#12"><abbr title="App\Http\Requests\StoreReviewRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReviewRequest.php.html#20"><abbr title="App\Http\Requests\StoreReviewRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReviewRequest.php.html#31"><abbr title="App\Http\Requests\StoreReviewRequest::attributes">attributes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/StoreReviewRequest.php.html#42"><abbr title="App\Http\Requests\StoreReviewRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateBookRequest.php.html#10"><abbr title="App\Http\Requests\UpdateBookRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateBookRequest.php.html#15"><abbr title="App\Http\Requests\UpdateBookRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateBookRequest.php.html#35"><abbr title="App\Http\Requests\UpdateBookRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateGenreRequest.php.html#13"><abbr title="App\Http\Requests\UpdateGenreRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateGenreRequest.php.html#21"><abbr title="App\Http\Requests\UpdateGenreRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateGenreRequest.php.html#38"><abbr title="App\Http\Requests\UpdateGenreRequest::attributes">attributes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateGenreRequest.php.html#48"><abbr title="App\Http\Requests\UpdateGenreRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReadingPlanRequest.php.html#14"><abbr title="App\Http\Requests\UpdateReadingPlanRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReadingPlanRequest.php.html#22"><abbr title="App\Http\Requests\UpdateReadingPlanRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReadingPlanRequest.php.html#36"><abbr title="App\Http\Requests\UpdateReadingPlanRequest::attributes">attributes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReadingPlanRequest.php.html#46"><abbr title="App\Http\Requests\UpdateReadingPlanRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReviewRequest.php.html#12"><abbr title="App\Http\Requests\UpdateReviewRequest::authorize">authorize</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReviewRequest.php.html#20"><abbr title="App\Http\Requests\UpdateReviewRequest::rules">rules</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReviewRequest.php.html#31"><abbr title="App\Http\Requests\UpdateReviewRequest::attributes">attributes</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Requests/UpdateReviewRequest.php.html#41"><abbr title="App\Http\Requests\UpdateReviewRequest::messages">messages</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/BookDetailResource.php.html#10"><abbr title="App\Http\Resources\BookDetailResource::toArray">toArray</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/BookResource.php.html#10"><abbr title="App\Http\Resources\BookResource::toArray">toArray</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Resources/ReviewResource.php.html#10"><abbr title="App\Http\Resources\ReviewResource::toArray">toArray</abbr></a></td><td class="text-right">0%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Controllers/BookController.php.html#22"><abbr title="App\Http\Controllers\BookController::index">index</abbr></a></td><td class="text-right">72</td></tr>
+       <tr><td><a href="Controllers/ReportController.php.html#11"><abbr title="App\Http\Controllers\ReportController::index">index</abbr></a></td><td class="text-right">42</td></tr>
+       <tr><td><a href="Controllers/BookController.php.html#194"><abbr title="App\Http\Controllers\BookController::searchByIsbn">searchByIsbn</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Middleware/RedirectIfAuthenticated.php.html#18"><abbr title="App\Http\Middleware\RedirectIfAuthenticated::handle">handle</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#23"><abbr title="App\Http\Controllers\Api\V1\BookController::index">index</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Controllers/LoginController.php.html#15"><abbr title="App\Http\Controllers\LoginController::login">login</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Controllers/Api/V1/AuthController.php.html#11"><abbr title="App\Http\Controllers\Api\V1\AuthController::token">token</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#59"><abbr title="App\Http\Controllers\Api\V1\BookController::show">show</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/Api/V1/BookController.php.html#123"><abbr title="App\Http\Controllers\Api\V1\BookController::destroy">destroy</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/FavoriteController.php.html#29"><abbr title="App\Http\Controllers\FavoriteController::toggle">toggle</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/GenreController.php.html#89"><abbr title="App\Http\Controllers\GenreController::destroy">destroy</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#62"><abbr title="App\Http\Controllers\ReviewController::edit">edit</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#74"><abbr title="App\Http\Controllers\ReviewController::update">update</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controllers/ReviewController.php.html#97"><abbr title="App\Http\Controllers\ReviewController::destroy">destroy</abbr></a></td><td class="text-right">6</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 10.1.16</a> using <a href="https://www.php.net/" target="_top">PHP 8.5.6</a> and <a href="https://phpunit.de/">PHPUnit 10.5.66</a> at Thu Dec 3 15:11:44 JST 2026.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="../_js/jquery.min.js?v=10.1.16" type="text/javascript"></script>
+  <script src="../_js/d3.min.js?v=10.1.16" type="text/javascript"></script>
+  <script src="../_js/nv.d3.min.js?v=10.1.16" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([24,1,0,0,0,0,0,0,0,0,0,10], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([83,0,0,0,0,0,0,0,0,0,0,3], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[0,2,"<a href=\"Controllers\/Api\/V1\/AuthController.php.html#9\">App\\Http\\Controllers\\Api\\V1\\AuthController<\/a>"],[0,9,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#17\">App\\Http\\Controllers\\Api\\V1\\BookController<\/a>"],[1.6666666666666667,19,"<a href=\"Controllers\/BookController.php.html#17\">App\\Http\\Controllers\\BookController<\/a>"],[100,0,"<a href=\"Controllers\/Controller.php.html#9\">App\\Http\\Controllers\\Controller<\/a>"],[0,3,"<a href=\"Controllers\/FavoriteController.php.html#10\">App\\Http\\Controllers\\FavoriteController<\/a>"],[0,8,"<a href=\"Controllers\/GenreController.php.html#12\">App\\Http\\Controllers\\GenreController<\/a>"],[0,5,"<a href=\"Controllers\/LoginController.php.html#13\">App\\Http\\Controllers\\LoginController<\/a>"],[0,3,"<a href=\"Controllers\/NotificationController.php.html#8\">App\\Http\\Controllers\\NotificationController<\/a>"],[100,1,"<a href=\"Controllers\/RankingController.php.html#7\">App\\Http\\Controllers\\RankingController<\/a>"],[0,8,"<a href=\"Controllers\/ReadingPlanController.php.html#15\">App\\Http\\Controllers\\ReadingPlanController<\/a>"],[0,6,"<a href=\"Controllers\/ReportController.php.html#9\">App\\Http\\Controllers\\ReportController<\/a>"],[0,9,"<a href=\"Controllers\/ReviewController.php.html#14\">App\\Http\\Controllers\\ReviewController<\/a>"],[100,0,"<a href=\"Kernel.php.html#7\">App\\Http\\Kernel<\/a>"],[100,2,"<a href=\"Middleware\/Authenticate.php.html#8\">App\\Http\\Middleware\\Authenticate<\/a>"],[100,0,"<a href=\"Middleware\/EncryptCookies.php.html#7\">App\\Http\\Middleware\\EncryptCookies<\/a>"],[100,0,"<a href=\"Middleware\/PreventRequestsDuringMaintenance.php.html#7\">App\\Http\\Middleware\\PreventRequestsDuringMaintenance<\/a>"],[0,4,"<a href=\"Middleware\/RedirectIfAuthenticated.php.html#11\">App\\Http\\Middleware\\RedirectIfAuthenticated<\/a>"],[100,0,"<a href=\"Middleware\/TrimStrings.php.html#7\">App\\Http\\Middleware\\TrimStrings<\/a>"],[0,1,"<a href=\"Middleware\/TrustHosts.php.html#7\">App\\Http\\Middleware\\TrustHosts<\/a>"],[100,0,"<a href=\"Middleware\/TrustProxies.php.html#8\">App\\Http\\Middleware\\TrustProxies<\/a>"],[100,0,"<a href=\"Middleware\/ValidateSignature.php.html#7\">App\\Http\\Middleware\\ValidateSignature<\/a>"],[100,0,"<a href=\"Middleware\/VerifyCsrfToken.php.html#7\">App\\Http\\Middleware\\VerifyCsrfToken<\/a>"],[0,3,"<a href=\"Requests\/LoginRequest.php.html#7\">App\\Http\\Requests\\LoginRequest<\/a>"],[0,3,"<a href=\"Requests\/RegisterRequest.php.html#8\">App\\Http\\Requests\\RegisterRequest<\/a>"],[0,3,"<a href=\"Requests\/StoreBookRequest.php.html#7\">App\\Http\\Requests\\StoreBookRequest<\/a>"],[0,3,"<a href=\"Requests\/StoreGenreRequest.php.html#7\">App\\Http\\Requests\\StoreGenreRequest<\/a>"],[0,4,"<a href=\"Requests\/StoreReadingPlanRequest.php.html#7\">App\\Http\\Requests\\StoreReadingPlanRequest<\/a>"],[0,4,"<a href=\"Requests\/StoreReviewRequest.php.html#7\">App\\Http\\Requests\\StoreReviewRequest<\/a>"],[0,3,"<a href=\"Requests\/UpdateBookRequest.php.html#8\">App\\Http\\Requests\\UpdateBookRequest<\/a>"],[0,4,"<a href=\"Requests\/UpdateGenreRequest.php.html#8\">App\\Http\\Requests\\UpdateGenreRequest<\/a>"],[0,4,"<a href=\"Requests\/UpdateReadingPlanRequest.php.html#9\">App\\Http\\Requests\\UpdateReadingPlanRequest<\/a>"],[0,4,"<a href=\"Requests\/UpdateReviewRequest.php.html#7\">App\\Http\\Requests\\UpdateReviewRequest<\/a>"],[0,1,"<a href=\"Resources\/BookDetailResource.php.html#8\">App\\Http\\Resources\\BookDetailResource<\/a>"],[0,1,"<a href=\"Resources\/BookResource.php.html#8\">App\\Http\\Resources\\BookResource<\/a>"],[0,1,"<a href=\"Resources\/ReviewResource.php.html#8\">App\\Http\\Resources\\ReviewResource<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[0,2,"<a href=\"Controllers\/Api\/V1\/AuthController.php.html#11\">App\\Http\\Controllers\\Api\\V1\\AuthController::token<\/a>"],[0,3,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#23\">App\\Http\\Controllers\\Api\\V1\\BookController::index<\/a>"],[0,2,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#59\">App\\Http\\Controllers\\Api\\V1\\BookController::show<\/a>"],[0,1,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#81\">App\\Http\\Controllers\\Api\\V1\\BookController::store<\/a>"],[0,1,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#98\">App\\Http\\Controllers\\Api\\V1\\BookController::update<\/a>"],[0,2,"<a href=\"Controllers\/Api\/V1\/BookController.php.html#123\">App\\Http\\Controllers\\Api\\V1\\BookController::destroy<\/a>"],[0,8,"<a href=\"Controllers\/BookController.php.html#22\">App\\Http\\Controllers\\BookController::index<\/a>"],[0,1,"<a href=\"Controllers\/BookController.php.html#81\">App\\Http\\Controllers\\BookController::show<\/a>"],[100,1,"<a href=\"Controllers\/BookController.php.html#97\">App\\Http\\Controllers\\BookController::create<\/a>"],[0,1,"<a href=\"Controllers\/BookController.php.html#107\">App\\Http\\Controllers\\BookController::store<\/a>"],[0,1,"<a href=\"Controllers\/BookController.php.html#135\">App\\Http\\Controllers\\BookController::edit<\/a>"],[0,1,"<a href=\"Controllers\/BookController.php.html#146\">App\\Http\\Controllers\\BookController::update<\/a>"],[0,1,"<a href=\"Controllers\/BookController.php.html#179\">App\\Http\\Controllers\\BookController::destroy<\/a>"],[0,5,"<a href=\"Controllers\/BookController.php.html#194\">App\\Http\\Controllers\\BookController::searchByIsbn<\/a>"],[0,1,"<a href=\"Controllers\/FavoriteController.php.html#15\">App\\Http\\Controllers\\FavoriteController::index<\/a>"],[0,2,"<a href=\"Controllers\/FavoriteController.php.html#29\">App\\Http\\Controllers\\FavoriteController::toggle<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#17\">App\\Http\\Controllers\\GenreController::index<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#29\">App\\Http\\Controllers\\GenreController::show<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#47\">App\\Http\\Controllers\\GenreController::create<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#55\">App\\Http\\Controllers\\GenreController::store<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#68\">App\\Http\\Controllers\\GenreController::edit<\/a>"],[0,1,"<a href=\"Controllers\/GenreController.php.html#76\">App\\Http\\Controllers\\GenreController::update<\/a>"],[0,2,"<a href=\"Controllers\/GenreController.php.html#89\">App\\Http\\Controllers\\GenreController::destroy<\/a>"],[0,3,"<a href=\"Controllers\/LoginController.php.html#15\">App\\Http\\Controllers\\LoginController::login<\/a>"],[0,1,"<a href=\"Controllers\/LoginController.php.html#39\">App\\Http\\Controllers\\LoginController::store<\/a>"],[0,1,"<a href=\"Controllers\/LoginController.php.html#55\">App\\Http\\Controllers\\LoginController::destroy<\/a>"],[0,1,"<a href=\"Controllers\/NotificationController.php.html#13\">App\\Http\\Controllers\\NotificationController::index<\/a>"],[0,1,"<a href=\"Controllers\/NotificationController.php.html#29\">App\\Http\\Controllers\\NotificationController::markAsRead<\/a>"],[0,1,"<a href=\"Controllers\/NotificationController.php.html#52\">App\\Http\\Controllers\\NotificationController::markAllAsRead<\/a>"],[100,1,"<a href=\"Controllers\/RankingController.php.html#12\">App\\Http\\Controllers\\RankingController::index<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#20\">App\\Http\\Controllers\\ReadingPlanController::index<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#40\">App\\Http\\Controllers\\ReadingPlanController::create<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#53\">App\\Http\\Controllers\\ReadingPlanController::store<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#79\">App\\Http\\Controllers\\ReadingPlanController::edit<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#94\">App\\Http\\Controllers\\ReadingPlanController::update<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#114\">App\\Http\\Controllers\\ReadingPlanController::destroy<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#128\">App\\Http\\Controllers\\ReadingPlanController::complete<\/a>"],[0,1,"<a href=\"Controllers\/ReadingPlanController.php.html#145\">App\\Http\\Controllers\\ReadingPlanController::authorizePlan<\/a>"],[0,6,"<a href=\"Controllers\/ReportController.php.html#11\">App\\Http\\Controllers\\ReportController::index<\/a>"],[0,1,"<a href=\"Controllers\/ReviewController.php.html#16\">App\\Http\\Controllers\\ReviewController::index<\/a>"],[0,1,"<a href=\"Controllers\/ReviewController.php.html#33\">App\\Http\\Controllers\\ReviewController::like<\/a>"],[0,1,"<a href=\"Controllers\/ReviewController.php.html#42\">App\\Http\\Controllers\\ReviewController::store<\/a>"],[0,2,"<a href=\"Controllers\/ReviewController.php.html#62\">App\\Http\\Controllers\\ReviewController::edit<\/a>"],[0,2,"<a href=\"Controllers\/ReviewController.php.html#74\">App\\Http\\Controllers\\ReviewController::update<\/a>"],[0,2,"<a href=\"Controllers\/ReviewController.php.html#97\">App\\Http\\Controllers\\ReviewController::destroy<\/a>"],[100,2,"<a href=\"Middleware\/Authenticate.php.html#13\">App\\Http\\Middleware\\Authenticate::redirectTo<\/a>"],[0,4,"<a href=\"Middleware\/RedirectIfAuthenticated.php.html#18\">App\\Http\\Middleware\\RedirectIfAuthenticated::handle<\/a>"],[0,1,"<a href=\"Middleware\/TrustHosts.php.html#14\">App\\Http\\Middleware\\TrustHosts::hosts<\/a>"],[0,1,"<a href=\"Requests\/LoginRequest.php.html#9\">App\\Http\\Requests\\LoginRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/LoginRequest.php.html#14\">App\\Http\\Requests\\LoginRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/LoginRequest.php.html#22\">App\\Http\\Requests\\LoginRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/RegisterRequest.php.html#10\">App\\Http\\Requests\\RegisterRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/RegisterRequest.php.html#15\">App\\Http\\Requests\\RegisterRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/RegisterRequest.php.html#34\">App\\Http\\Requests\\RegisterRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/StoreBookRequest.php.html#12\">App\\Http\\Requests\\StoreBookRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/StoreBookRequest.php.html#22\">App\\Http\\Requests\\StoreBookRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/StoreBookRequest.php.html#39\">App\\Http\\Requests\\StoreBookRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/StoreGenreRequest.php.html#12\">App\\Http\\Requests\\StoreGenreRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/StoreGenreRequest.php.html#20\">App\\Http\\Requests\\StoreGenreRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/StoreGenreRequest.php.html#35\">App\\Http\\Requests\\StoreGenreRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/StoreReadingPlanRequest.php.html#12\">App\\Http\\Requests\\StoreReadingPlanRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/StoreReadingPlanRequest.php.html#20\">App\\Http\\Requests\\StoreReadingPlanRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/StoreReadingPlanRequest.php.html#38\">App\\Http\\Requests\\StoreReadingPlanRequest::attributes<\/a>"],[0,1,"<a href=\"Requests\/StoreReadingPlanRequest.php.html#49\">App\\Http\\Requests\\StoreReadingPlanRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/StoreReviewRequest.php.html#12\">App\\Http\\Requests\\StoreReviewRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/StoreReviewRequest.php.html#20\">App\\Http\\Requests\\StoreReviewRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/StoreReviewRequest.php.html#31\">App\\Http\\Requests\\StoreReviewRequest::attributes<\/a>"],[0,1,"<a href=\"Requests\/StoreReviewRequest.php.html#42\">App\\Http\\Requests\\StoreReviewRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/UpdateBookRequest.php.html#10\">App\\Http\\Requests\\UpdateBookRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/UpdateBookRequest.php.html#15\">App\\Http\\Requests\\UpdateBookRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/UpdateBookRequest.php.html#35\">App\\Http\\Requests\\UpdateBookRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/UpdateGenreRequest.php.html#13\">App\\Http\\Requests\\UpdateGenreRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/UpdateGenreRequest.php.html#21\">App\\Http\\Requests\\UpdateGenreRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/UpdateGenreRequest.php.html#38\">App\\Http\\Requests\\UpdateGenreRequest::attributes<\/a>"],[0,1,"<a href=\"Requests\/UpdateGenreRequest.php.html#48\">App\\Http\\Requests\\UpdateGenreRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/UpdateReadingPlanRequest.php.html#14\">App\\Http\\Requests\\UpdateReadingPlanRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/UpdateReadingPlanRequest.php.html#22\">App\\Http\\Requests\\UpdateReadingPlanRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/UpdateReadingPlanRequest.php.html#36\">App\\Http\\Requests\\UpdateReadingPlanRequest::attributes<\/a>"],[0,1,"<a href=\"Requests\/UpdateReadingPlanRequest.php.html#46\">App\\Http\\Requests\\UpdateReadingPlanRequest::messages<\/a>"],[0,1,"<a href=\"Requests\/UpdateReviewRequest.php.html#12\">App\\Http\\Requests\\UpdateReviewRequest::authorize<\/a>"],[0,1,"<a href=\"Requests\/UpdateReviewRequest.php.html#20\">App\\Http\\Requests\\UpdateReviewRequest::rules<\/a>"],[0,1,"<a href=\"Requests\/UpdateReviewRequest.php.html#31\">App\\Http\\Requests\\UpdateReviewRequest::attributes<\/a>"],[0,1,"<a href=\"Requests\/UpdateReviewRequest.php.html#41\">App\\Http\\Requests\\UpdateReviewRequest::messages<\/a>"],[0,1,"<a href=\"Resources\/BookDetailResource.php.html#10\">App\\Http\\Resources\\BookDetailResource::toArray<\/a>"],[0,1,"<a href=\"Resources\/BookResource.php.html#10\">App\\Http\\Resources\\BookResource::toArray<\/a>"],[0,1,"<a href=\"Resources\/ReviewResource.php.html#10\">App\\Http\\Resources\\ReviewResource::toArray<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>
